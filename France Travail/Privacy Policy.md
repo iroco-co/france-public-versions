@@ -255,6 +255,6 @@ Notez-le en 1 clic
 
 Évaluation de larticle {0} :
 
-72 notes
+73 notes
 
 notÃ©  3 sur 5
