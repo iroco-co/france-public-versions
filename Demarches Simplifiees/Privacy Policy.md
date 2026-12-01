@@ -10,7 +10,7 @@ C’est vrai, vous n’avez pas eu à cliquer sur un bloc qui recouvre la moiti�
   
 Rien d’exceptionnel, pas de passe-droit. Nous respectons simplement la loi, qui dit que certains outils de suivi d’audience, correctement configurés pour respecter la vie privée, sont exemptés d’autorisation préalable.  
   
-Nous utilisons pour cela [Matomo](https://matomo.org/), un outil [libre](https://matomo.org/free-software/), paramétré pour être en conformité avec la [recommandation « Cookies »](https://www.cnil.fr/fr/solutions-pour-la-mesure-daudience) de la CNIL. Cela signifie que votre adresse IP, par exemple, est anonymisée avant d’être enregistrée. Il est donc impossible d’associer vos visites sur ce site à votre personne.
+Nous utilisons pour cela [Matomo](https://matomo.org/ "Matomo — Nouvel onglet"), un outil [libre](https://matomo.org/free-software/ "libre — Nouvel onglet"), paramétré pour être en conformité avec la [recommandation « Cookies »](https://www.cnil.fr/fr/solutions-pour-la-mesure-daudience) de la CNIL. Cela signifie que votre adresse IP, par exemple, est anonymisée avant d’être enregistrée. Il est donc impossible d’associer vos visites sur ce site à votre personne.
 
 Comment désactiver le suivi statistique sur mon navigateur ?
 ------------------------------------------------------------
