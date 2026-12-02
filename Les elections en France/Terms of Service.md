@@ -75,7 +75,7 @@ Ministère de l’Intérieur
 Place Beauvau  
 75800 Paris CEDEX 08
 
-Par messagerie : [mediatheque\[at\]interieur.gouv.fr](mailto:mediatheque@interieur.gouv.fr "mediatheque[at]interieur.gouv.fr")
+Par messagerie : [mediatheque\[at\]interieur.gouv.fr](mailto:mediatheque@interieur.gouv.fr "mediatheque[at]interieur.gouv.fr - Nouvelle fenêtre")
 
 ### Création de liens vers le site "Les élections en France"
 
@@ -106,7 +106,7 @@ Pour lire le format PDF, plusieurs lecteurs libres et gratuits existent. Le site
 
 ### Accès au site
 
-Le ministère de l’Intérieur ainsi que l’hébergeur s’efforcent de permettre que les internautes puissent avoir accès en continu au site ["Les élections en France"](https://www.elections.interieur.gouv.fr/www.elections.interieur.gouv.fr "\"Les élections en France\""). 
+Le ministère de l’Intérieur ainsi que l’hébergeur s’efforcent de permettre que les internautes puissent avoir accès en continu au site ["Les élections en France"](https://www.elections.interieur.gouv.fr/www.elections.interieur.gouv.fr "&quot;Les élections en France&quot; - Nouvelle fenêtre"). 
 
 Néanmoins, le ministère se réserve le droit de ne pouvoir garantir l’accessibilité à son site internet et à l’ensemble des téléservices proposés en cas de force majeure (panne, intention technique de maintenance).
 
