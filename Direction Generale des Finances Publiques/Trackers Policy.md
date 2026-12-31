@@ -1,13 +1,15 @@
-Le site impots.gouv.fr est actuellement en maintenance.
-=======================================================
+Le site impots.gouv est temporairement fermé.
+=============================================
 
-Durant cette intervention, vous ne pouvez pas consulter la documentation et les actualités, ni télécharger de formulaire.
+Dans un contexte de recrudescence des cyberattaques visant les sites publics comme privés ces derniers jours, la DGFiP a décidé, par précaution, de suspendre temporairement l’accès à ses applications exposées sur Internet, y compris celles mises à la disposition de ses partenaires, jusqu’au matin du 4 janvier.
 
-**Vous ne pouvez pas accéder à votre espace Finances publiques ni à votre espace professionnel ou Partenaire, ainsi qu'à l'ensemble des services en ligne.**
+Durant cette interruption, vous ne pouvez pas consulter la documentation et les actualités, ni télécharger de formulaire.
 
-Nos équipes sont pleinement mobilisées pour rétablir l'accès à l'ensemble des fonctionnalités du site dans les meilleurs délais.
+Vous ne pouvez pas accéder à votre espace Finances publiques, à votre espace professionnel ou Partenaire, ni à l’ensemble des services en ligne de la DGFiP.
 
-Nous vous prions de bien vouloir nous excuser pour la gêne occasionnée.
+Des mesures de tolérance sont prévues pour les démarches et paiements concernés par la fermeture.
+
+Nous vous prions de bien vouloir nous excuser pour la gêne occasionnée et vous remercions de votre compréhension.
 
 delestage du portail pour le PSN
 
